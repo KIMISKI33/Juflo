@@ -35,6 +35,7 @@ concurrency:
 jobs:
   track:
     name: Snapshot clones for ruflo ecosystem
+    if: github.repository == 'ruvnet/ruflo'
     runs-on: ubuntu-latest
 
     steps:
